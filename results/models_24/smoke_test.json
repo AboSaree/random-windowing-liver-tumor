@@ -1,0 +1,76 @@
+{
+ "date": "2026-12-15T18:04:24",
+ "smoke_cfg": {
+  "EPOCHS": 3,
+  "STEPS": 50,
+  "BATCH": 8,
+  "ACCUM": 1,
+  "BASE": 32,
+  "PATCH": 96
+ },
+ "full_cfg": {
+  "EPOCHS": 50,
+  "STEPS": 500,
+  "BATCH": 8,
+  "ACCUM": 1,
+  "BASE": 32,
+  "PATCH": 96
+ },
+ "device": "cuda",
+ "arms": {
+  "proposed": {
+   "losses": [
+    1.147,
+    0.8394,
+    0.7798
+   ],
+   "loss_decreased": true,
+   "peak_mem_GiB": 13.82,
+   "pred_voxels_bg_liver_tumor": [
+    74633060,
+    4714244,
+    749078
+   ],
+   "classes_present": [
+    true,
+    true,
+    true
+   ],
+   "tumor_dice_val": [
+    0.002,
+    0.202,
+    0.026
+   ],
+   "ok": true
+  },
+  "control": {
+   "losses": [
+    1.1187,
+    0.7659,
+    0.7746
+   ],
+   "loss_decreased": true,
+   "peak_mem_GiB": 13.82,
+   "pred_voxels_bg_liver_tumor": [
+    79866307,
+    229262,
+    813
+   ],
+   "classes_present": [
+    true,
+    true,
+    true
+   ],
+   "tumor_dice_val": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "ok": true
+  }
+ },
+ "passed": true,
+ "oom": false,
+ "gpu": "NVIDIA GeForce RTX 5070 Ti",
+ "gpu_total_GiB": 15.5
+}

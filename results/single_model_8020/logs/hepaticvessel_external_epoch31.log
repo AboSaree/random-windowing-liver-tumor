@@ -1,0 +1,937 @@
+Device: cuda
+GPU: NVIDIA GeForce RTX 5070 Ti
+Loaded checkpoint: /data/iyassine/cw-26-dl-5/cache/results_random_8020/model_epoch31.pt
+Checkpoint epoch: 31
+Matched labeled cases: 303
+Ground-truth tumor label: 2
+
+[1/303] Case 001
+  Tumor Dice: 0.00000
+
+[2/303] Case 002
+  Tumor Dice: 0.84887
+
+[3/303] Case 004
+  Tumor Dice: 0.00000
+
+[4/303] Case 005
+  Tumor Dice: 0.00000
+
+[5/303] Case 007
+  Tumor Dice: 0.48047
+
+[6/303] Case 008
+  Tumor Dice: 0.55416
+
+[7/303] Case 010
+  Tumor Dice: 0.78357
+
+[8/303] Case 011
+  Tumor Dice: 0.00000
+
+[9/303] Case 013
+  Tumor Dice: 0.67621
+
+[10/303] Case 016
+  Tumor Dice: 0.28391
+
+[11/303] Case 018
+  Tumor Dice: 0.03513
+
+[12/303] Case 019
+  Tumor Dice: 0.68791
+
+[13/303] Case 020
+  Tumor Dice: 0.12860
+
+[14/303] Case 022
+  Tumor Dice: 0.47776
+
+[15/303] Case 023
+  Tumor Dice: 0.71732
+
+[16/303] Case 025
+  Tumor Dice: 0.71925
+
+[17/303] Case 026
+  Tumor Dice: 0.49690
+
+[18/303] Case 027
+  Tumor Dice: 0.91537
+
+[19/303] Case 028
+  Tumor Dice: 0.77900
+
+[20/303] Case 029
+  Tumor Dice: 0.59452
+
+[21/303] Case 030
+  Tumor Dice: 0.74790
+
+[22/303] Case 031
+  Tumor Dice: 0.73038
+
+[23/303] Case 032
+  Tumor Dice: 0.45087
+
+[24/303] Case 033
+  Tumor Dice: 0.91012
+
+[25/303] Case 039
+  Tumor Dice: 0.01944
+
+[26/303] Case 040
+  Tumor Dice: 0.82797
+
+[27/303] Case 042
+  Tumor Dice: 0.09697
+
+[28/303] Case 044
+  Tumor Dice: 0.03324
+
+[29/303] Case 046
+  Tumor Dice: 0.52771
+
+[30/303] Case 049
+  Tumor Dice: 0.35101
+
+[31/303] Case 050
+  Tumor Dice: 0.65782
+
+[32/303] Case 051
+  Tumor Dice: 0.67624
+
+[33/303] Case 052
+  Tumor Dice: 0.00000
+
+[34/303] Case 053
+  Tumor Dice: 0.00000
+
+[35/303] Case 057
+  Tumor Dice: 0.78626
+
+[36/303] Case 058
+  Tumor Dice: 0.00060
+
+[37/303] Case 059
+  Tumor Dice: 0.30854
+
+[38/303] Case 061
+  Tumor Dice: 0.32508
+
+[39/303] Case 062
+  Tumor Dice: 0.00000
+
+[40/303] Case 065
+  Tumor Dice: 0.04444
+
+[41/303] Case 066
+  Tumor Dice: 0.80184
+
+[42/303] Case 067
+  Tumor Dice: 0.70791
+
+[43/303] Case 068
+  Tumor Dice: 0.49507
+
+[44/303] Case 070
+  Tumor Dice: 0.26114
+
+[45/303] Case 071
+  Tumor Dice: 0.90648
+
+[46/303] Case 072
+  Tumor Dice: 0.39355
+
+[47/303] Case 075
+  Tumor Dice: 0.00000
+
+[48/303] Case 077
+  Tumor Dice: 0.58551
+
+[49/303] Case 078
+  Tumor Dice: 0.04174
+
+[50/303] Case 079
+  Tumor Dice: 0.30974
+
+[51/303] Case 080
+  Tumor Dice: 0.84997
+
+[52/303] Case 081
+  Tumor Dice: 0.64279
+
+[53/303] Case 082
+  Tumor Dice: 0.69048
+
+[54/303] Case 083
+  Tumor Dice: 0.44156
+
+[55/303] Case 084
+  Tumor Dice: 0.72771
+
+[56/303] Case 085
+  Tumor Dice: 0.27737
+
+[57/303] Case 086
+  Tumor Dice: 0.78070
+
+[58/303] Case 087
+  Tumor Dice: 0.79810
+
+[59/303] Case 088
+  Tumor Dice: 0.84620
+
+[60/303] Case 089
+  Tumor Dice: 0.51375
+
+[61/303] Case 090
+  Tumor Dice: 0.86966
+
+[62/303] Case 091
+  Tumor Dice: 0.53906
+
+[63/303] Case 092
+  Tumor Dice: 0.07817
+
+[64/303] Case 093
+  Tumor Dice: 0.61369
+
+[65/303] Case 094
+  Tumor Dice: 0.64984
+
+[66/303] Case 096
+  Tumor Dice: 0.38468
+
+[67/303] Case 097
+  Tumor Dice: 0.00000
+
+[68/303] Case 098
+  Tumor Dice: 0.84573
+
+[69/303] Case 100
+  Tumor Dice: 0.02479
+
+[70/303] Case 102
+  Tumor Dice: 0.00000
+
+[71/303] Case 103
+  Tumor Dice: 0.77321
+
+[72/303] Case 104
+  Tumor Dice: 0.21300
+
+[73/303] Case 108
+  Tumor Dice: 0.49615
+
+[74/303] Case 110
+  Tumor Dice: 0.93615
+
+[75/303] Case 111
+  Tumor Dice: 0.08815
+
+[76/303] Case 112
+  Tumor Dice: 0.88800
+
+[77/303] Case 113
+  Tumor Dice: 0.88490
+
+[78/303] Case 115
+  Tumor Dice: 0.00000
+
+[79/303] Case 116
+  Tumor Dice: 0.09186
+
+[80/303] Case 117
+  Tumor Dice: 0.40776
+
+[81/303] Case 119
+  Tumor Dice: 0.90345
+
+[82/303] Case 121
+  Tumor Dice: 0.02864
+
+[83/303] Case 123
+  Tumor Dice: 0.56589
+
+[84/303] Case 124
+  Tumor Dice: 0.30241
+
+[85/303] Case 125
+  Tumor Dice: 0.85300
+
+[86/303] Case 127
+  Tumor Dice: 0.00000
+
+[87/303] Case 128
+  Tumor Dice: 0.43138
+
+[88/303] Case 129
+  Tumor Dice: 0.01526
+
+[89/303] Case 131
+  Tumor Dice: 0.79926
+
+[90/303] Case 132
+  Tumor Dice: 0.62236
+
+[91/303] Case 133
+  Tumor Dice: 0.00000
+
+[92/303] Case 136
+  Tumor Dice: 0.75585
+
+[93/303] Case 137
+  Tumor Dice: 0.07947
+
+[94/303] Case 138
+  Tumor Dice: 0.85035
+
+[95/303] Case 139
+  Tumor Dice: 0.86094
+
+[96/303] Case 140
+  Tumor Dice: 0.83005
+
+[97/303] Case 141
+  Tumor Dice: 0.68724
+
+[98/303] Case 142
+  Tumor Dice: 0.00000
+
+[99/303] Case 144
+  Tumor Dice: 0.80589
+
+[100/303] Case 145
+  Tumor Dice: 0.60573
+
+[101/303] Case 146
+  Tumor Dice: 0.65449
+
+[102/303] Case 147
+  Tumor Dice: 0.90976
+
+[103/303] Case 148
+  Tumor Dice: 0.84298
+
+[104/303] Case 150
+  Tumor Dice: 0.54436
+
+[105/303] Case 151
+  Tumor Dice: 0.56071
+
+[106/303] Case 154
+  Tumor Dice: 0.00000
+
+[107/303] Case 157
+  Tumor Dice: 0.76048
+
+[108/303] Case 158
+  Tumor Dice: 0.51545
+
+[109/303] Case 159
+  Tumor Dice: 0.22015
+
+[110/303] Case 160
+  Tumor Dice: 0.14233
+
+[111/303] Case 161
+  Tumor Dice: 0.31817
+
+[112/303] Case 163
+  Tumor Dice: 0.82320
+
+[113/303] Case 164
+  Tumor Dice: 0.63501
+
+[114/303] Case 165
+  Tumor Dice: 0.46337
+
+[115/303] Case 166
+  Tumor Dice: 0.70543
+
+[116/303] Case 167
+  Tumor Dice: 0.69136
+
+[117/303] Case 171
+  Tumor Dice: 0.02955
+
+[118/303] Case 172
+  Tumor Dice: 0.60765
+
+[119/303] Case 173
+  Tumor Dice: 0.43275
+
+[120/303] Case 174
+  Tumor Dice: 0.00121
+
+[121/303] Case 175
+  Tumor Dice: 0.85665
+
+[122/303] Case 177
+  Tumor Dice: 0.81708
+
+[123/303] Case 178
+  Tumor Dice: 0.62794
+
+[124/303] Case 179
+  Tumor Dice: 0.84793
+
+[125/303] Case 181
+  Tumor Dice: 0.80726
+
+[126/303] Case 183
+  Tumor Dice: 0.69210
+
+[127/303] Case 184
+  Tumor Dice: 0.56910
+
+[128/303] Case 185
+  Tumor Dice: 0.85438
+
+[129/303] Case 186
+  Tumor Dice: 0.73953
+
+[130/303] Case 189
+  Tumor Dice: 0.30632
+
+[131/303] Case 192
+  Tumor Dice: 0.76569
+
+[132/303] Case 193
+  Tumor Dice: 0.71271
+
+[133/303] Case 194
+  Tumor Dice: 0.75614
+
+[134/303] Case 195
+  Tumor Dice: 0.40000
+
+[135/303] Case 196
+  Tumor Dice: 0.00000
+
+[136/303] Case 197
+  Tumor Dice: 0.78132
+
+[137/303] Case 198
+  Tumor Dice: 0.00007
+
+[138/303] Case 199
+  Tumor Dice: 0.51287
+
+[139/303] Case 200
+  Tumor Dice: 0.53209
+
+[140/303] Case 201
+  Tumor Dice: 0.83084
+
+[141/303] Case 203
+  Tumor Dice: 0.82058
+
+[142/303] Case 206
+  Tumor Dice: 0.01141
+
+[143/303] Case 207
+  Tumor Dice: 0.24333
+
+[144/303] Case 208
+  Tumor Dice: 0.81507
+
+[145/303] Case 209
+  Tumor Dice: 0.73347
+
+[146/303] Case 210
+  Tumor Dice: 0.73362
+
+[147/303] Case 211
+  Tumor Dice: 0.00000
+
+[148/303] Case 213
+  Tumor Dice: 0.28714
+
+[149/303] Case 214
+  Tumor Dice: 0.42115
+
+[150/303] Case 215
+  Tumor Dice: 0.78952
+
+[151/303] Case 217
+  Tumor Dice: 0.47931
+
+[152/303] Case 218
+  Tumor Dice: 0.81557
+
+[153/303] Case 219
+  Tumor Dice: 0.49291
+
+[154/303] Case 221
+  Tumor Dice: 0.64767
+
+[155/303] Case 222
+  Tumor Dice: 0.89575
+
+[156/303] Case 223
+  Tumor Dice: 0.73664
+
+[157/303] Case 224
+  Tumor Dice: 0.29030
+
+[158/303] Case 225
+  Tumor Dice: 0.44419
+
+[159/303] Case 227
+  Tumor Dice: 0.76953
+
+[160/303] Case 229
+  Tumor Dice: 0.64422
+
+[161/303] Case 230
+  Tumor Dice: 0.00000
+
+[162/303] Case 231
+  Tumor Dice: 0.07733
+
+[163/303] Case 233
+  Tumor Dice: 0.61009
+
+[164/303] Case 234
+  Tumor Dice: 0.26773
+
+[165/303] Case 235
+  Tumor Dice: 0.89515
+
+[166/303] Case 236
+  Tumor Dice: 0.00437
+
+[167/303] Case 237
+  Tumor Dice: 0.00000
+
+[168/303] Case 238
+  Tumor Dice: 0.24153
+
+[169/303] Case 240
+  Tumor Dice: 0.46551
+
+[170/303] Case 242
+  Tumor Dice: 0.71449
+
+[171/303] Case 244
+  Tumor Dice: 0.22544
+
+[172/303] Case 245
+  Tumor Dice: 0.13257
+
+[173/303] Case 246
+  Tumor Dice: 0.75106
+
+[174/303] Case 248
+  Tumor Dice: 0.80333
+
+[175/303] Case 255
+  Tumor Dice: 0.13124
+
+[176/303] Case 256
+  Tumor Dice: 0.51513
+
+[177/303] Case 258
+  Tumor Dice: 0.30635
+
+[178/303] Case 259
+  Tumor Dice: 0.72064
+
+[179/303] Case 262
+  Tumor Dice: 0.00811
+
+[180/303] Case 263
+  Tumor Dice: 0.71729
+
+[181/303] Case 265
+  Tumor Dice: 0.56575
+
+[182/303] Case 266
+  Tumor Dice: 0.19397
+
+[183/303] Case 268
+  Tumor Dice: 0.56948
+
+[184/303] Case 269
+  Tumor Dice: 0.00000
+
+[185/303] Case 270
+  Tumor Dice: 0.70612
+
+[186/303] Case 271
+  Tumor Dice: 0.82024
+
+[187/303] Case 272
+  Tumor Dice: 0.00000
+
+[188/303] Case 274
+  Tumor Dice: 0.66218
+
+[189/303] Case 275
+  Tumor Dice: 0.61352
+
+[190/303] Case 278
+  Tumor Dice: 0.77444
+
+[191/303] Case 279
+  Tumor Dice: 0.58609
+
+[192/303] Case 280
+  Tumor Dice: 0.81522
+
+[193/303] Case 281
+  Tumor Dice: 0.59818
+
+[194/303] Case 282
+  Tumor Dice: 0.75688
+
+[195/303] Case 284
+  Tumor Dice: 0.71685
+
+[196/303] Case 285
+  Tumor Dice: 0.59002
+
+[197/303] Case 286
+  Tumor Dice: 0.28245
+
+[198/303] Case 287
+  Tumor Dice: 0.61340
+
+[199/303] Case 289
+  Tumor Dice: 0.41686
+
+[200/303] Case 290
+  Tumor Dice: 0.32829
+
+[201/303] Case 291
+  Tumor Dice: 0.73873
+
+[202/303] Case 293
+  Tumor Dice: 0.85802
+
+[203/303] Case 294
+  Tumor Dice: 0.70674
+
+[204/303] Case 296
+  Tumor Dice: 0.71134
+
+[205/303] Case 297
+  Tumor Dice: 0.48424
+
+[206/303] Case 299
+  Tumor Dice: 0.79432
+
+[207/303] Case 300
+  Tumor Dice: 0.50045
+
+[208/303] Case 303
+  Tumor Dice: 0.00000
+
+[209/303] Case 305
+  Tumor Dice: 0.88595
+
+[210/303] Case 307
+  Tumor Dice: 0.83997
+
+[211/303] Case 308
+  Tumor Dice: 0.21841
+
+[212/303] Case 309
+  Tumor Dice: 0.50175
+
+[213/303] Case 314
+  Tumor Dice: 0.23194
+
+[214/303] Case 318
+  Tumor Dice: 0.72196
+
+[215/303] Case 319
+  Tumor Dice: 0.32164
+
+[216/303] Case 320
+  Tumor Dice: 0.80840
+
+[217/303] Case 321
+  Tumor Dice: 0.51905
+
+[218/303] Case 322
+  Tumor Dice: 0.54929
+
+[219/303] Case 323
+  Tumor Dice: 0.63062
+
+[220/303] Case 324
+  Tumor Dice: 0.77657
+
+[221/303] Case 325
+  Tumor Dice: 0.68227
+
+[222/303] Case 327
+  Tumor Dice: 0.53569
+
+[223/303] Case 329
+  Tumor Dice: 0.64145
+
+[224/303] Case 330
+  Tumor Dice: 0.27358
+
+[225/303] Case 332
+  Tumor Dice: 0.51223
+
+[226/303] Case 333
+  Tumor Dice: 0.78357
+
+[227/303] Case 335
+  Tumor Dice: 0.70240
+
+[228/303] Case 336
+  Tumor Dice: 0.84567
+
+[229/303] Case 338
+  Tumor Dice: 0.92611
+
+[230/303] Case 340
+  Tumor Dice: 0.77271
+
+[231/303] Case 341
+  Tumor Dice: 0.70517
+
+[232/303] Case 344
+  Tumor Dice: 0.70772
+
+[233/303] Case 345
+  Tumor Dice: 0.08131
+
+[234/303] Case 348
+  Tumor Dice: 0.68926
+
+[235/303] Case 349
+  Tumor Dice: 0.32955
+
+[236/303] Case 350
+  Tumor Dice: 0.80090
+
+[237/303] Case 353
+  Tumor Dice: 0.76043
+
+[238/303] Case 356
+  Tumor Dice: 0.77790
+
+[239/303] Case 358
+  Tumor Dice: 0.75568
+
+[240/303] Case 359
+  Tumor Dice: 0.68195
+
+[241/303] Case 361
+  Tumor Dice: 0.85450
+
+[242/303] Case 362
+  Tumor Dice: 0.80128
+
+[243/303] Case 363
+  Tumor Dice: 0.00000
+
+[244/303] Case 367
+  Tumor Dice: 0.38305
+
+[245/303] Case 368
+  Tumor Dice: 0.66687
+
+[246/303] Case 369
+  Tumor Dice: 0.72422
+
+[247/303] Case 371
+  Tumor Dice: 0.78313
+
+[248/303] Case 372
+  Tumor Dice: 0.60270
+
+[249/303] Case 373
+  Tumor Dice: 0.81874
+
+[250/303] Case 374
+  Tumor Dice: 0.80177
+
+[251/303] Case 375
+  Tumor Dice: 0.90475
+
+[252/303] Case 378
+  Tumor Dice: 0.64883
+
+[253/303] Case 379
+  Tumor Dice: 0.15597
+
+[254/303] Case 382
+  Tumor Dice: 0.39330
+
+[255/303] Case 383
+  Tumor Dice: 0.86035
+
+[256/303] Case 384
+  Tumor Dice: 0.74375
+
+[257/303] Case 385
+  Tumor Dice: 0.67266
+
+[258/303] Case 386
+  Tumor Dice: 0.00859
+
+[259/303] Case 388
+  Tumor Dice: 0.83129
+
+[260/303] Case 389
+  Tumor Dice: 0.82627
+
+[261/303] Case 391
+  Tumor Dice: 0.81613
+
+[262/303] Case 393
+  Tumor Dice: 0.09260
+
+[263/303] Case 396
+  Tumor Dice: 0.61757
+
+[264/303] Case 397
+  Tumor Dice: 0.88846
+
+[265/303] Case 398
+  Tumor Dice: 0.06559
+
+[266/303] Case 400
+  Tumor Dice: 0.83124
+
+[267/303] Case 401
+  Tumor Dice: 0.00000
+
+[268/303] Case 402
+  Tumor Dice: 0.80494
+
+[269/303] Case 404
+  Tumor Dice: 0.75679
+
+[270/303] Case 406
+  Tumor Dice: 0.47844
+
+[271/303] Case 407
+  Tumor Dice: 0.80698
+
+[272/303] Case 408
+  Tumor Dice: 0.21946
+
+[273/303] Case 409
+  Tumor Dice: 0.75628
+
+[274/303] Case 411
+  Tumor Dice: 0.72361
+
+[275/303] Case 412
+  Tumor Dice: 0.19329
+
+[276/303] Case 416
+  Tumor Dice: 0.21589
+
+[277/303] Case 419
+  Tumor Dice: 0.00000
+
+[278/303] Case 420
+  Tumor Dice: 0.87268
+
+[279/303] Case 422
+  Tumor Dice: 0.83688
+
+[280/303] Case 423
+  Tumor Dice: 0.75344
+
+[281/303] Case 424
+  Tumor Dice: 0.84169
+
+[282/303] Case 425
+  Tumor Dice: 0.41650
+
+[283/303] Case 427
+  Tumor Dice: 0.73671
+
+[284/303] Case 429
+  Tumor Dice: 0.84115
+
+[285/303] Case 431
+  Tumor Dice: 0.66380
+
+[286/303] Case 432
+  Tumor Dice: 0.77475
+
+[287/303] Case 433
+  Tumor Dice: 0.72457
+
+[288/303] Case 434
+  Tumor Dice: 0.00000
+
+[289/303] Case 437
+  Tumor Dice: 0.54622
+
+[290/303] Case 438
+  Tumor Dice: 0.84481
+
+[291/303] Case 440
+  Tumor Dice: 0.84555
+
+[292/303] Case 441
+  Tumor Dice: 0.81609
+
+[293/303] Case 442
+  Tumor Dice: 0.88204
+
+[294/303] Case 443
+  Tumor Dice: 0.88355
+
+[295/303] Case 444
+  Tumor Dice: 0.88706
+
+[296/303] Case 445
+  Tumor Dice: 0.26940
+
+[297/303] Case 446
+  Tumor Dice: 0.02149
+
+[298/303] Case 447
+  Tumor Dice: 0.35387
+
+[299/303] Case 453
+  Tumor Dice: 0.79355
+
+[300/303] Case 454
+  Tumor Dice: 0.87240
+
+[301/303] Case 455
+  Tumor Dice: 0.64731
+
+[302/303] Case 456
+  Tumor Dice: 0.88069
+
+[303/303] Case 458
+  Tumor Dice: 0.76938
+
+========== EXTERNAL TEST SUMMARY ==========
+dataset: Task08_HepaticVessel
+checkpoint: /data/iyassine/cw-26-dl-5/cache/results_random_8020/model_epoch31.pt
+checkpoint_epoch: 31
+windowing: random
+input_spacing_mm: [1.5, 1.5, 1.5]
+tumor_label: 2
+total_cases: 303
+tumor_positive_cases_scored: 303
+empty_tumor_gt_cases: 0
+mean_tumor_dice: 0.5325214395735977
+std_tumor_dice_population: 0.29971378973611223
+median_tumor_dice: 0.6350078333231601
+min_tumor_dice: 0.0
+max_tumor_dice: 0.9361537867675442
+gpu: NVIDIA GeForce RTX 5070 Ti
+
+Saved files:
+Per-case CSV: /data/iyassine/cw-26-dl-5/cache/results_random_8020/hepaticvessel_external_epoch31/per_case_results.csv
+Summary JSON: /data/iyassine/cw-26-dl-5/cache/results_random_8020/hepaticvessel_external_epoch31/summary.json
+Prediction masks: /data/iyassine/cw-26-dl-5/cache/results_random_8020/hepaticvessel_external_epoch31/predictions

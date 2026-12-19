@@ -1,0 +1,457 @@
+==================================
+Evaluating Epoch 005
+==================================
+Device: cuda
+GPU: NVIDIA GeForce RTX 5070 Ti
+Evaluating checkpoint epoch: 5
+Loaded checkpoint epoch 5
+Validation cases: 26
+[1/26] Case index 14
+  Tumor Dice: 0.28849
+[2/26] Case index 130
+  Tumor Dice: 0.00733
+[3/26] Case index 57
+  Tumor Dice: 0.70528
+[4/26] Case index 94
+  Tumor Dice: 0.53498
+[5/26] Case index 23
+  Tumor Dice: 0.00000
+[6/26] Case index 29
+  Tumor Dice: 0.11563
+[7/26] Case index 106
+[8/26] Case index 89
+[9/26] Case index 100
+  Tumor Dice: 0.85236
+[10/26] Case index 79
+  Tumor Dice: 0.52270
+[11/26] Case index 2
+  Tumor Dice: 0.64671
+[12/26] Case index 65
+  Tumor Dice: 0.13095
+[13/26] Case index 88
+  Tumor Dice: 0.00000
+[14/26] Case index 118
+  Tumor Dice: 0.70906
+[15/26] Case index 95
+  Tumor Dice: 0.00000
+[16/26] Case index 76
+  Tumor Dice: 0.32577
+[17/26] Case index 1
+  Tumor Dice: 0.08524
+[18/26] Case index 116
+  Tumor Dice: 0.15878
+[19/26] Case index 112
+  Tumor Dice: 0.00000
+[20/26] Case index 21
+  Tumor Dice: 0.13178
+[21/26] Case index 109
+  Tumor Dice: 0.21437
+[22/26] Case index 40
+  Tumor Dice: 0.57492
+[23/26] Case index 105
+[24/26] Case index 20
+  Tumor Dice: 0.04102
+[25/26] Case index 126
+  Tumor Dice: 0.37676
+[26/26] Case index 56
+  Tumor Dice: 0.00882
+
+===== VALIDATION SUMMARY =====
+{
+  "checkpoint_epoch": 5,
+  "windowing": "random",
+  "validation_cases_total": 26,
+  "tumor_positive_cases_scored": 23,
+  "no_tumor_cases_skipped": 3,
+  "mean_tumor_dice": 0.27960557392886576,
+  "std_tumor_dice_population": 0.2715647617055543,
+  "median_tumor_dice": 0.15877679483056215,
+  "min_tumor_dice": 0.0,
+  "max_tumor_dice": 0.8523612024176871,
+  "gpu": "NVIDIA GeForce RTX 5070 Ti"
+}
+
+Saved: /data/iyassine/cw-26-dl-5/cache/results_random_8020/validation_epoch005_per_case.csv
+Saved: /data/iyassine/cw-26-dl-5/cache/results_random_8020/validation_epoch005_summary.json
+Saved validation Dice and training loss graphs.
+==================================
+Evaluating Epoch 010
+==================================
+Device: cuda
+GPU: NVIDIA GeForce RTX 5070 Ti
+Evaluating checkpoint epoch: 10
+Loaded checkpoint epoch 10
+Validation cases: 26
+[1/26] Case index 14
+  Tumor Dice: 0.41570
+[2/26] Case index 130
+  Tumor Dice: 0.01046
+[3/26] Case index 57
+  Tumor Dice: 0.80835
+[4/26] Case index 94
+  Tumor Dice: 0.62944
+[5/26] Case index 23
+  Tumor Dice: 0.00000
+[6/26] Case index 29
+  Tumor Dice: 0.00000
+[7/26] Case index 106
+[8/26] Case index 89
+[9/26] Case index 100
+  Tumor Dice: 0.87792
+[10/26] Case index 79
+  Tumor Dice: 0.67222
+[11/26] Case index 2
+  Tumor Dice: 0.59483
+[12/26] Case index 65
+  Tumor Dice: 0.56867
+[13/26] Case index 88
+  Tumor Dice: 0.03214
+[14/26] Case index 118
+  Tumor Dice: 0.83363
+[15/26] Case index 95
+  Tumor Dice: 0.00000
+[16/26] Case index 76
+  Tumor Dice: 0.76089
+[17/26] Case index 1
+  Tumor Dice: 0.64327
+[18/26] Case index 116
+  Tumor Dice: 0.00000
+[19/26] Case index 112
+  Tumor Dice: 0.58353
+[20/26] Case index 21
+  Tumor Dice: 0.32407
+[21/26] Case index 109
+  Tumor Dice: 0.59020
+[22/26] Case index 40
+  Tumor Dice: 0.71524
+[23/26] Case index 105
+[24/26] Case index 20
+  Tumor Dice: 0.08229
+[25/26] Case index 126
+  Tumor Dice: 0.31083
+[26/26] Case index 56
+  Tumor Dice: 0.00033
+
+===== VALIDATION SUMMARY =====
+{
+  "checkpoint_epoch": 10,
+  "windowing": "random",
+  "validation_cases_total": 26,
+  "tumor_positive_cases_scored": 23,
+  "no_tumor_cases_skipped": 3,
+  "mean_tumor_dice": 0.4110437432690786,
+  "std_tumor_dice_population": 0.3185503109521695,
+  "median_tumor_dice": 0.5686728395061729,
+  "min_tumor_dice": 0.0,
+  "max_tumor_dice": 0.877922938685853,
+  "gpu": "NVIDIA GeForce RTX 5070 Ti"
+}
+
+Saved: /data/iyassine/cw-26-dl-5/cache/results_random_8020/validation_epoch010_per_case.csv
+Saved: /data/iyassine/cw-26-dl-5/cache/results_random_8020/validation_epoch010_summary.json
+Saved validation Dice and training loss graphs.
+==================================
+Evaluating Epoch 015
+==================================
+Device: cuda
+GPU: NVIDIA GeForce RTX 5070 Ti
+Evaluating checkpoint epoch: 15
+Loaded checkpoint epoch 15
+Validation cases: 26
+[1/26] Case index 14
+  Tumor Dice: 0.41242
+[2/26] Case index 130
+  Tumor Dice: 0.26806
+[3/26] Case index 57
+  Tumor Dice: 0.78893
+[4/26] Case index 94
+  Tumor Dice: 0.62962
+[5/26] Case index 23
+  Tumor Dice: 0.75339
+[6/26] Case index 29
+  Tumor Dice: 0.00000
+[7/26] Case index 106
+[8/26] Case index 89
+[9/26] Case index 100
+  Tumor Dice: 0.90516
+[10/26] Case index 79
+  Tumor Dice: 0.80683
+[11/26] Case index 2
+  Tumor Dice: 0.70868
+[12/26] Case index 65
+  Tumor Dice: 0.71997
+[13/26] Case index 88
+  Tumor Dice: 0.37277
+[14/26] Case index 118
+  Tumor Dice: 0.78390
+[15/26] Case index 95
+  Tumor Dice: 0.00000
+[16/26] Case index 76
+  Tumor Dice: 0.89590
+[17/26] Case index 1
+  Tumor Dice: 0.71256
+[18/26] Case index 116
+  Tumor Dice: 0.00000
+[19/26] Case index 112
+  Tumor Dice: 0.56413
+[20/26] Case index 21
+  Tumor Dice: 0.24429
+[21/26] Case index 109
+  Tumor Dice: 0.46730
+[22/26] Case index 40
+  Tumor Dice: 0.73089
+[23/26] Case index 105
+[24/26] Case index 20
+  Tumor Dice: 0.11030
+[25/26] Case index 126
+  Tumor Dice: 0.00000
+[26/26] Case index 56
+  Tumor Dice: 0.67905
+
+===== VALIDATION SUMMARY =====
+{
+  "checkpoint_epoch": 15,
+  "windowing": "random",
+  "validation_cases_total": 26,
+  "tumor_positive_cases_scored": 23,
+  "no_tumor_cases_skipped": 3,
+  "mean_tumor_dice": 0.5023540581606373,
+  "std_tumor_dice_population": 0.308049691094209,
+  "median_tumor_dice": 0.6296172476829295,
+  "min_tumor_dice": 0.0,
+  "max_tumor_dice": 0.9051642318542679,
+  "gpu": "NVIDIA GeForce RTX 5070 Ti"
+}
+
+Saved: /data/iyassine/cw-26-dl-5/cache/results_random_8020/validation_epoch015_per_case.csv
+Saved: /data/iyassine/cw-26-dl-5/cache/results_random_8020/validation_epoch015_summary.json
+Saved validation Dice and training loss graphs.
+==================================
+Evaluating Epoch 020
+==================================
+Device: cuda
+GPU: NVIDIA GeForce RTX 5070 Ti
+Evaluating checkpoint epoch: 20
+Loaded checkpoint epoch 20
+Validation cases: 26
+[1/26] Case index 14
+  Tumor Dice: 0.27114
+[2/26] Case index 130
+  Tumor Dice: 0.23564
+[3/26] Case index 57
+  Tumor Dice: 0.73237
+[4/26] Case index 94
+  Tumor Dice: 0.04366
+[5/26] Case index 23
+  Tumor Dice: 0.72667
+[6/26] Case index 29
+  Tumor Dice: 0.10737
+[7/26] Case index 106
+[8/26] Case index 89
+[9/26] Case index 100
+  Tumor Dice: 0.90336
+[10/26] Case index 79
+  Tumor Dice: 0.79544
+[11/26] Case index 2
+  Tumor Dice: 0.63004
+[12/26] Case index 65
+  Tumor Dice: 0.40497
+[13/26] Case index 88
+  Tumor Dice: 0.64481
+[14/26] Case index 118
+  Tumor Dice: 0.58012
+[15/26] Case index 95
+  Tumor Dice: 0.00000
+[16/26] Case index 76
+  Tumor Dice: 0.90145
+[17/26] Case index 1
+  Tumor Dice: 0.76172
+[18/26] Case index 116
+  Tumor Dice: 0.00000
+[19/26] Case index 112
+  Tumor Dice: 0.35538
+[20/26] Case index 21
+  Tumor Dice: 0.06776
+[21/26] Case index 109
+  Tumor Dice: 0.71139
+[22/26] Case index 40
+  Tumor Dice: 0.60862
+[23/26] Case index 105
+[24/26] Case index 20
+  Tumor Dice: 0.07387
+[25/26] Case index 126
+  Tumor Dice: 0.41322
+[26/26] Case index 56
+  Tumor Dice: 0.54478
+
+===== VALIDATION SUMMARY =====
+{
+  "checkpoint_epoch": 20,
+  "windowing": "random",
+  "validation_cases_total": 26,
+  "tumor_positive_cases_scored": 23,
+  "no_tumor_cases_skipped": 3,
+  "mean_tumor_dice": 0.4571211586827087,
+  "std_tumor_dice_population": 0.2975314493166806,
+  "median_tumor_dice": 0.5447810788126864,
+  "min_tumor_dice": 0.0,
+  "max_tumor_dice": 0.9033591468967201,
+  "gpu": "NVIDIA GeForce RTX 5070 Ti"
+}
+
+Saved: /data/iyassine/cw-26-dl-5/cache/results_random_8020/validation_epoch020_per_case.csv
+Saved: /data/iyassine/cw-26-dl-5/cache/results_random_8020/validation_epoch020_summary.json
+Saved validation Dice and training loss graphs.
+==================================
+Evaluating Epoch 025
+==================================
+Device: cuda
+GPU: NVIDIA GeForce RTX 5070 Ti
+Evaluating checkpoint epoch: 25
+Loaded checkpoint epoch 25
+Validation cases: 26
+[1/26] Case index 14
+  Tumor Dice: 0.32289
+[2/26] Case index 130
+  Tumor Dice: 0.02352
+[3/26] Case index 57
+  Tumor Dice: 0.48667
+[4/26] Case index 94
+  Tumor Dice: 0.57134
+[5/26] Case index 23
+  Tumor Dice: 0.82200
+[6/26] Case index 29
+  Tumor Dice: 0.02957
+[7/26] Case index 106
+[8/26] Case index 89
+[9/26] Case index 100
+  Tumor Dice: 0.90723
+[10/26] Case index 79
+  Tumor Dice: 0.81168
+[11/26] Case index 2
+  Tumor Dice: 0.78332
+[12/26] Case index 65
+  Tumor Dice: 0.00000
+[13/26] Case index 88
+  Tumor Dice: 0.60850
+[14/26] Case index 118
+  Tumor Dice: 0.76814
+[15/26] Case index 95
+  Tumor Dice: 0.00000
+[16/26] Case index 76
+  Tumor Dice: 0.89882
+[17/26] Case index 1
+  Tumor Dice: 0.73585
+[18/26] Case index 116
+  Tumor Dice: 0.00000
+[19/26] Case index 112
+  Tumor Dice: 0.09362
+[20/26] Case index 21
+  Tumor Dice: 0.43467
+[21/26] Case index 109
+  Tumor Dice: 0.77969
+[22/26] Case index 40
+  Tumor Dice: 0.71463
+[23/26] Case index 105
+[24/26] Case index 20
+  Tumor Dice: 0.39908
+[25/26] Case index 126
+  Tumor Dice: 0.08859
+[26/26] Case index 56
+  Tumor Dice: 0.56505
+
+===== VALIDATION SUMMARY =====
+{
+  "checkpoint_epoch": 25,
+  "windowing": "random",
+  "validation_cases_total": 26,
+  "tumor_positive_cases_scored": 23,
+  "no_tumor_cases_skipped": 3,
+  "mean_tumor_dice": 0.47151530511455525,
+  "std_tumor_dice_population": 0.32564234848209356,
+  "median_tumor_dice": 0.5650508658521808,
+  "min_tumor_dice": 0.0,
+  "max_tumor_dice": 0.9072339511896984,
+  "gpu": "NVIDIA GeForce RTX 5070 Ti"
+}
+
+Saved: /data/iyassine/cw-26-dl-5/cache/results_random_8020/validation_epoch025_per_case.csv
+Saved: /data/iyassine/cw-26-dl-5/cache/results_random_8020/validation_epoch025_summary.json
+Saved validation Dice and training loss graphs.
+==================================
+Evaluating Epoch 030
+==================================
+Device: cuda
+GPU: NVIDIA GeForce RTX 5070 Ti
+Evaluating checkpoint epoch: 30
+Loaded checkpoint epoch 30
+Validation cases: 26
+[1/26] Case index 14
+  Tumor Dice: 0.52321
+[2/26] Case index 130
+  Tumor Dice: 0.03750
+[3/26] Case index 57
+  Tumor Dice: 0.85090
+[4/26] Case index 94
+  Tumor Dice: 0.59449
+[5/26] Case index 23
+  Tumor Dice: 0.00000
+[6/26] Case index 29
+  Tumor Dice: 0.00000
+[7/26] Case index 106
+[8/26] Case index 89
+[9/26] Case index 100
+  Tumor Dice: 0.90425
+[10/26] Case index 79
+  Tumor Dice: 0.80816
+[11/26] Case index 2
+  Tumor Dice: 0.83977
+[12/26] Case index 65
+  Tumor Dice: 0.76471
+[13/26] Case index 88
+  Tumor Dice: 0.51246
+[14/26] Case index 118
+  Tumor Dice: 0.83418
+[15/26] Case index 95
+  Tumor Dice: 0.00000
+[16/26] Case index 76
+  Tumor Dice: 0.90099
+[17/26] Case index 1
+  Tumor Dice: 0.69983
+[18/26] Case index 116
+  Tumor Dice: 0.00000
+[19/26] Case index 112
+  Tumor Dice: 0.71762
+[20/26] Case index 21
+  Tumor Dice: 0.34319
+[21/26] Case index 109
+  Tumor Dice: 0.76228
+[22/26] Case index 40
+  Tumor Dice: 0.79221
+[23/26] Case index 105
+[24/26] Case index 20
+  Tumor Dice: 0.07011
+[25/26] Case index 126
+  Tumor Dice: 0.51098
+[26/26] Case index 56
+  Tumor Dice: 0.37474
+
+===== VALIDATION SUMMARY =====
+{
+  "checkpoint_epoch": 30,
+  "windowing": "random",
+  "validation_cases_total": 26,
+  "tumor_positive_cases_scored": 23,
+  "no_tumor_cases_skipped": 3,
+  "mean_tumor_dice": 0.514850945974534,
+  "std_tumor_dice_population": 0.33130917655444164,
+  "median_tumor_dice": 0.5944877294347661,
+  "min_tumor_dice": 0.0,
+  "max_tumor_dice": 0.9042451915021921,
+  "gpu": "NVIDIA GeForce RTX 5070 Ti"
+}
+
+Saved: /data/iyassine/cw-26-dl-5/cache/results_random_8020/validation_epoch030_per_case.csv
+Saved: /data/iyassine/cw-26-dl-5/cache/results_random_8020/validation_epoch030_summary.json
+Saved validation Dice and training loss graphs.
+ALL CHECKPOINT EVALUATIONS COMPLETED

@@ -11,6 +11,13 @@ runs/
 *.pth
 *.ckpt
 *.h5
-results/figures/*.pnglogs/
+*.resume
+*.bak
+*.zip
+results/figures/*.png
+
+# cluster job output (keep the folder, drop the files)
+logs/*
+!logs/.gitkeep
 *.out
 *.err

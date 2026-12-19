@@ -1,0 +1,95 @@
+Device: cuda
+GPU: NVIDIA GeForce RTX 5070 Ti
+Loaded checkpoint epoch 31
+Validation cases: 26
+[1/26] Case index 14
+  Tumor Dice: 0.52598
+  Saved prediction: /data/iyassine/cw-26-dl-5/cache/results_random_8020/validation_epoch31/predictions/lits_014_tumor_pred.nii.gz
+[2/26] Case index 130
+  Tumor Dice: 0.11384
+  Saved prediction: /data/iyassine/cw-26-dl-5/cache/results_random_8020/validation_epoch31/predictions/lits_130_tumor_pred.nii.gz
+[3/26] Case index 57
+  Tumor Dice: 0.80440
+  Saved prediction: /data/iyassine/cw-26-dl-5/cache/results_random_8020/validation_epoch31/predictions/lits_057_tumor_pred.nii.gz
+[4/26] Case index 94
+  Tumor Dice: 0.59183
+  Saved prediction: /data/iyassine/cw-26-dl-5/cache/results_random_8020/validation_epoch31/predictions/lits_094_tumor_pred.nii.gz
+[5/26] Case index 23
+  Tumor Dice: 0.73903
+  Saved prediction: /data/iyassine/cw-26-dl-5/cache/results_random_8020/validation_epoch31/predictions/lits_023_tumor_pred.nii.gz
+[6/26] Case index 29
+  Tumor Dice: 0.29645
+  Saved prediction: /data/iyassine/cw-26-dl-5/cache/results_random_8020/validation_epoch31/predictions/lits_029_tumor_pred.nii.gz
+[7/26] Case index 106
+[8/26] Case index 89
+[9/26] Case index 100
+  Tumor Dice: 0.92186
+  Saved prediction: /data/iyassine/cw-26-dl-5/cache/results_random_8020/validation_epoch31/predictions/lits_100_tumor_pred.nii.gz
+[10/26] Case index 79
+  Tumor Dice: 0.79391
+  Saved prediction: /data/iyassine/cw-26-dl-5/cache/results_random_8020/validation_epoch31/predictions/lits_079_tumor_pred.nii.gz
+[11/26] Case index 2
+  Tumor Dice: 0.86622
+  Saved prediction: /data/iyassine/cw-26-dl-5/cache/results_random_8020/validation_epoch31/predictions/lits_002_tumor_pred.nii.gz
+[12/26] Case index 65
+  Tumor Dice: 0.76556
+  Saved prediction: /data/iyassine/cw-26-dl-5/cache/results_random_8020/validation_epoch31/predictions/lits_065_tumor_pred.nii.gz
+[13/26] Case index 88
+  Tumor Dice: 0.71262
+  Saved prediction: /data/iyassine/cw-26-dl-5/cache/results_random_8020/validation_epoch31/predictions/lits_088_tumor_pred.nii.gz
+[14/26] Case index 118
+  Tumor Dice: 0.82740
+  Saved prediction: /data/iyassine/cw-26-dl-5/cache/results_random_8020/validation_epoch31/predictions/lits_118_tumor_pred.nii.gz
+[15/26] Case index 95
+  Tumor Dice: 0.00000
+  Saved prediction: /data/iyassine/cw-26-dl-5/cache/results_random_8020/validation_epoch31/predictions/lits_095_tumor_pred.nii.gz
+[16/26] Case index 76
+  Tumor Dice: 0.89222
+  Saved prediction: /data/iyassine/cw-26-dl-5/cache/results_random_8020/validation_epoch31/predictions/lits_076_tumor_pred.nii.gz
+[17/26] Case index 1
+  Tumor Dice: 0.71090
+  Saved prediction: /data/iyassine/cw-26-dl-5/cache/results_random_8020/validation_epoch31/predictions/lits_001_tumor_pred.nii.gz
+[18/26] Case index 116
+  Tumor Dice: 0.00000
+  Saved prediction: /data/iyassine/cw-26-dl-5/cache/results_random_8020/validation_epoch31/predictions/lits_116_tumor_pred.nii.gz
+[19/26] Case index 112
+  Tumor Dice: 0.63742
+  Saved prediction: /data/iyassine/cw-26-dl-5/cache/results_random_8020/validation_epoch31/predictions/lits_112_tumor_pred.nii.gz
+[20/26] Case index 21
+  Tumor Dice: 0.30105
+  Saved prediction: /data/iyassine/cw-26-dl-5/cache/results_random_8020/validation_epoch31/predictions/lits_021_tumor_pred.nii.gz
+[21/26] Case index 109
+  Tumor Dice: 0.74286
+  Saved prediction: /data/iyassine/cw-26-dl-5/cache/results_random_8020/validation_epoch31/predictions/lits_109_tumor_pred.nii.gz
+[22/26] Case index 40
+  Tumor Dice: 0.79415
+  Saved prediction: /data/iyassine/cw-26-dl-5/cache/results_random_8020/validation_epoch31/predictions/lits_040_tumor_pred.nii.gz
+[23/26] Case index 105
+[24/26] Case index 20
+  Tumor Dice: 0.11278
+  Saved prediction: /data/iyassine/cw-26-dl-5/cache/results_random_8020/validation_epoch31/predictions/lits_020_tumor_pred.nii.gz
+[25/26] Case index 126
+  Tumor Dice: 0.00000
+  Saved prediction: /data/iyassine/cw-26-dl-5/cache/results_random_8020/validation_epoch31/predictions/lits_126_tumor_pred.nii.gz
+[26/26] Case index 56
+  Tumor Dice: 0.55952
+  Saved prediction: /data/iyassine/cw-26-dl-5/cache/results_random_8020/validation_epoch31/predictions/lits_056_tumor_pred.nii.gz
+
+===== VALIDATION SUMMARY =====
+{
+  "checkpoint_epoch": 31,
+  "windowing": "random",
+  "validation_cases_total": 26,
+  "tumor_positive_cases_scored": 23,
+  "no_tumor_cases_skipped": 3,
+  "mean_tumor_dice": 0.5526084689082247,
+  "std_tumor_dice_population": 0.31018623680396146,
+  "median_tumor_dice": 0.710896921017403,
+  "min_tumor_dice": 0.0,
+  "max_tumor_dice": 0.9218602930145859,
+  "gpu": "NVIDIA GeForce RTX 5070 Ti"
+}
+
+Saved: /data/iyassine/cw-26-dl-5/cache/results_random_8020/validation_epoch31_per_case.csv
+Saved: /data/iyassine/cw-26-dl-5/cache/results_random_8020/validation_epoch31_summary.json
+Saved validation Dice and training loss graphs.

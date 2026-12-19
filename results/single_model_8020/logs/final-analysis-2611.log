@@ -1,0 +1,17 @@
+FINAL ANALYSIS COMPLETED
+Output: /data/iyassine/cw-26-dl-5/cache/results_random_8020/final_analysis_epoch31
+Validation/External/Combined tables saved.
+Per-epoch Macro and Micro Dice saved.
+Detection metrics and plots saved.
+ epoch  total_cases  tumor_positive_cases  macro_patient_dice  micro_global_dice  median_patient_dice  std_patient_dice  min_patient_dice  max_patient_dice
+     5           26                    23            0.279606           0.466791             0.158777          0.271565               0.0          0.852361
+    10           26                    23            0.411044           0.542885             0.568673          0.318550               0.0          0.877923
+    15           26                    23            0.502354           0.616878             0.629617          0.308050               0.0          0.905164
+    20           26                    23            0.457121           0.542739             0.544781          0.297531               0.0          0.903359
+    25           26                    23            0.471515           0.603396             0.565051          0.325642               0.0          0.907234
+    30           26                    23            0.514851           0.596072             0.594488          0.331309               0.0          0.904245
+    31           26                    23            0.552608           0.629396             0.710897          0.310186               0.0          0.921860
+   dataset  TP  FN  FP  TN  sensitivity  specificity  precision  accuracy
+Validation  21   2   2   1     0.913043     0.333333   0.913043  0.846154
+  External 290  13   0   0     0.957096          NaN   1.000000  0.957096
+  Combined 311  15   2   1     0.953988     0.333333   0.993610  0.948328
