@@ -11,4 +11,6 @@ runs/
 *.pth
 *.ckpt
 *.h5
-results/figures/*.png
+results/figures/*.pnglogs/
+*.out
+*.err

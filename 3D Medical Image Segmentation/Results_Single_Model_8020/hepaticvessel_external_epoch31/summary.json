@@ -1,0 +1,21 @@
+{
+  "dataset": "Task08_HepaticVessel",
+  "checkpoint": "/data/iyassine/cw-26-dl-5/cache/results_random_8020/model_epoch31.pt",
+  "checkpoint_epoch": 31,
+  "windowing": "random",
+  "input_spacing_mm": [
+    1.5,
+    1.5,
+    1.5
+  ],
+  "tumor_label": 2,
+  "total_cases": 303,
+  "tumor_positive_cases_scored": 303,
+  "empty_tumor_gt_cases": 0,
+  "mean_tumor_dice": 0.5325214395735977,
+  "std_tumor_dice_population": 0.29971378973611223,
+  "median_tumor_dice": 0.6350078333231601,
+  "min_tumor_dice": 0.0,
+  "max_tumor_dice": 0.9361537867675442,
+  "gpu": "NVIDIA GeForce RTX 5070 Ti"
+}

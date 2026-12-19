@@ -1,0 +1,13 @@
+{
+  "checkpoint_epoch": 30,
+  "windowing": "random",
+  "validation_cases_total": 26,
+  "tumor_positive_cases_scored": 23,
+  "no_tumor_cases_skipped": 3,
+  "mean_tumor_dice": 0.514850945974534,
+  "std_tumor_dice_population": 0.33130917655444164,
+  "median_tumor_dice": 0.5944877294347661,
+  "min_tumor_dice": 0.0,
+  "max_tumor_dice": 0.9042451915021921,
+  "gpu": "NVIDIA GeForce RTX 5070 Ti"
+}

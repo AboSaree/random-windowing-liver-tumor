@@ -1,0 +1,10 @@
+numpy
+scipy
+pandas
+matplotlib
+tqdm
+nibabel
+SimpleITK
+# torch is installed separately to match the cluster CUDA driver:
+#   see scripts/slurm/setup/install_torch_auto.sh
+torch

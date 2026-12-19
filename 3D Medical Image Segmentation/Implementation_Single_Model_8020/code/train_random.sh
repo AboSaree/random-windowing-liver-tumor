@@ -1,0 +1,19 @@
+#!/bin/bash
+#SBATCH --job-name=dl-train-rand
+#SBATCH --partition=cw
+#SBATCH --nodelist=gpu-01
+#SBATCH --gres=gpu:1
+#SBATCH --cpus-per-task=4
+#SBATCH --mem=16G
+#SBATCH --time=60:00:00
+#SBATCH --output=logs/%x-%j.out
+set -eo pipefail
+cd "${SLURM_SUBMIT_DIR:-$PWD}"
+source ./env.sh
+module load conda
+conda activate dl_clean
+export OMP_NUM_THREADS=1
+export MKL_NUM_THREADS=1
+export OPENBLAS_NUM_THREADS=1
+nvidia-smi --query-gpu=name,memory.total --format=csv
+python -u train_random.py --stage train --num-workers 0
